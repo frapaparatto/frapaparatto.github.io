@@ -1,6 +1,7 @@
 ---
 title: "Running a PostgreSQL service inside a Docker container"
 date: "2026-10-12"
+draft: true
 description: "Running a throwaway Postgres in Docker for experiments: pull, run, connect with psql, stop and restart."
 tags:
   - postgres

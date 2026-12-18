@@ -1,6 +1,7 @@
 ---
 title: "Sockets and TCP, from system calls to Rust's TcpListener"
 date: "2026-11-20"
+draft: true
 description: "What the kernel does when a Rust program binds, accepts and reads from a TCP socket, seen with strace."
 tags:
   - rust
